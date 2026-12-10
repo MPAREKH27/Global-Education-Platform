@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Academy",
+  "description": "Global education platform with online courses, interactive student dashboard, subscription memberships, verifiable certificates, and Shopify/WordPress storefront templates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
